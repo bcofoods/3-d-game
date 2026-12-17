@@ -1,0 +1,57 @@
+{
+  "name": "sky-route",
+  "version": "0.1.0",
+  "description": "苍穹航线 SKY ROUTE：基于 VISLite 与 @vislite/renderer3d 的 Low-Poly 街机飞行游戏，含无限流式地图、城市峡谷、空战与排行榜",
+  "scripts": {
+    "dev": "webpack server --config ./config/webpack.dev.js",
+    "build": "webpack --config ./config/webpack.prod.js",
+    "watch": "webpack --config ./config/webpack.dev.js --watch",
+    "test": "node tests/blueprint.test.mjs && node tests/blueprint-stats.test.mjs && node tests/blueprint-perf.test.mjs && node tests/editor-logic.test.mjs && node tests/editor-controller.test.mjs && node tests/plane-normals.test.mjs && node tests/editor-preview.test.mjs && node tests/blueprint-geometry.test.mjs && node tests/blueprint-real-geometry.test.mjs && node tests/blueprint-assembly.test.mjs && node tests/lobby-gate.test.mjs && node tests/plane-lighting.test.mjs && node tests/plane-geometry-colors.test.mjs && node tests/flight-controls.test.mjs && node tests/plane-blueprint-flight.test.mjs && node tests/combat-free-weapons.test.mjs && node tests/editor-shortcuts.test.mjs && node tests/editor-layer-reveal.test.mjs && node tests/editor-layer-navigation.test.mjs",
+    "serve": "oipage-cli serve --config ./oipage.config.js",
+    "prestart": "node scripts/ensure-dist.js",
+    "start": "oipage-cli serve --config ./oipage.config.js",
+    "pack": "npm run build && node scripts/pack.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bcofoods/3-d-game.git"
+  },
+  "keywords": [
+    "flight",
+    "game",
+    "webgl",
+    "vislite",
+    "renderer3d",
+    "arcade",
+    "air-combat",
+    "sky-route"
+  ],
+  "author": "bcofoods",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/bcofoods/3-d-game/issues"
+  },
+  "homepage": "https://github.com/bcofoods/3-d-game",
+  "devDependencies": {
+    "@babel/cli": "^7.19.3",
+    "@babel/core": "^7.20.5",
+    "@babel/preset-env": "^7.20.2",
+    "babel-loader": "^9.1.0",
+    "css-loader": "^7.1.2",
+    "html-webpack-plugin": "^5.5.0",
+    "oipage": "^2.1.0",
+    "sass": "^1.86.0",
+    "sass-loader": "^16.0.5",
+    "terser-webpack-plugin": "^5.6.1",
+    "webpack": "^5.75.0",
+    "webpack-cli": "^5.0.1",
+    "webpack-dev-server": "^4.11.1",
+    "xhtml-to-json": "^0.3.0"
+  },
+  "dependencies": {
+    "@oipage/cli": "^0.3.0",
+    "@vislite/renderer3d": "^0.1.0",
+    "vislite": "^2.0.0",
+    "zipaper": "^0.5.0"
+  }
+}
